@@ -80,17 +80,17 @@ frozen (SHA-256 `5554045e2da48b8017f5e4c26bb7caa5454e47d4b2f30df0c76288a7d0b7f2c
 No training row is closer than 0.37 character-5-gram Jaccard to any test question.
 Same hardware (Kaggle T4 x2), bf16 and greedy decoding for every model.
 
-| Metric | Base Qwen3.5-4B | Base + rule cards | v1 | **v1 + rule cards (this release)** |
-|---|---|---|---|---|
-| STATUS accuracy | 45.0 | *running* | 81.0 | **90.0** |
-| English / Kannada | 51.0 / 38.5 | *running* | 78.8 / 83.3 | 91.3 / 88.5 |
-| NOT ELIGIBLE recall | 21.3 | *running* | 78.7 | 85.3 |
-| NEEDS VERIFICATION recall | 90.4 | *running* | 71.2 | 84.6 |
-| Told "eligible" wrongly | 8 | *running* | 17 | 8 |
-| Format followed | 92.5 | *running* | 100 | 100 |
-| Answered in the question's language | 67.5 | *running* | 97.5 | 96.0 |
-| REASON correct (automatic checker) | – | *running* | 47.0 | 71.0 |
-| Fully usable (STATUS + REASON right) | – | *running* | 42.0 | 65.0 |
+| Metric | Base Qwen3.5-4B | v1 | **v1 + rule cards (this release)** |
+|---|---|---|---|
+| STATUS accuracy | 45.0 | 81.0 | **90.0** |
+| English / Kannada | 51.0 / 38.5 | 78.8 / 83.3 | 91.3 / 88.5 |
+| NOT ELIGIBLE recall | 21.3 | 78.7 | 85.3 |
+| NEEDS VERIFICATION recall | 90.4 | 71.2 | 84.6 |
+| Told "eligible" wrongly | 8 | 17 | 8 |
+| Format followed | 92.5 | 100 | 100 |
+| Answered in the question's language | 67.5 | 97.5 | 96.0 |
+| REASON correct (automatic checker) | – | 47.0 | 71.0 |
+| Fully usable (STATUS + REASON right) | – | 42.0 | 65.0 |
 
 The REASON checker compares each reason with the gold reason and flags known wrong claims per scheme; it agrees
 with a full hand review of 200 v1 answers on 87% of rows. Hand review of v1: 44% fully usable.
