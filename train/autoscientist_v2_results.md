@@ -19,7 +19,7 @@ About 20 optimizer steps; train/validation loss moved only from about 1.95 to 1.
 
 ## Adaption's automatic judge
 - On our task (held-out rows): **base 58, fine-tuned 42** (v1 was fine-tuned 61.5%).
-- Agriculture category: base 40, fine-tuned 70.
+- The "Agriculture Win Rates" chart on this page is a locked Builder-plan placeholder (it shows the same 40/70 on every run), so it is not a result.
 
 ## Interpretation and decision
 AutoScientist keeps the config with the highest judge win rate against the base model. With the rule card in the prompt

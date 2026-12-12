@@ -21,7 +21,7 @@ Evidence: `data/adapted/status_flips.csv`.
 | Run | Dataset | Settings | Outcome |
 |---|---|---|---|
 | v1 (Dec 10) | train_v1, 1,270 rows | Instruction Tuning, Tiny (<10B), **Qwen3.5-4B**, columns Original prompt / Original completion, 0 augmentation rows. Start recipe LoRA r32/α64, 3 epochs, lr 5e-5 | AutoScientist moved to **5 epochs, lr 2e-4**. Judge win rate 61.5% on our task. Our gold test: **45% → 81%** STATUS accuracy (screens 05-07). |
-| v2 (Dec 12) | train_v2, 1,526 rows | Same, starting from v1's winning recipe (5 epochs, r32/α64) so that only the data changes | AutoScientist kept the **lightest** candidate: 1 epoch, lr 1e-5, LoRA r8/α16; loss only 1.95 → 1.70. Judge: **base 58, adapted 42**; agriculture domain eval base 40, adapted 70 (screen 16). Not released: see below. |
+| v2 (Dec 12) | train_v2, 1,526 rows | Same, starting from v1's winning recipe (5 epochs, r32/α64) so that only the data changes | AutoScientist kept the **lightest** candidate: 1 epoch, lr 1e-5, LoRA r8/α16; loss only 1.95 → 1.70. Judge: **base 58, adapted 42** (screen 16). Not released: see below. |
 
 Why v2 lost: with the rule card in the prompt, the base model already writes long card-based answers, and the
 judge preferred those to our strict 7-line format. AutoScientist optimises judge win rate, so the strongly trained
