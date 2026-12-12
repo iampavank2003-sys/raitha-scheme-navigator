@@ -1,0 +1,11 @@
+BUILD TRAIN v1
+seed rows: 644   Adaption rows: 644
+Adaption regenerated answers with a CHANGED STATUS: 98 (15.2%) -> not used
+  ELIGIBLE -> NEEDS VERIFICATION: 23, NEEDS VERIFICATION -> NOT ELIGIBLE: 21, NEEDS VERIFICATION -> ELIGIBLE: 18, NOT ELIGIBLE -> ELIGIBLE: 13, NOT ELIGIBLE -> NEEDS VERIFICATION: 12, ELIGIBLE -> NOT ELIGIBLE: 11
+rephrased questions added (paired with verified answers): 626
+rephrases rejected: a number from the question was lost: 18
+TOTAL train_v1 rows: 1270
+by status: NOT ELIGIBLE: 498 (39%), ELIGIBLE: 471 (37%), NEEDS VERIFICATION: 301 (24%)
+by language: kn: 733, en: 537
+by scheme: kcc: 156, krishi-bhagya: 172, pm-kisan: 176, pm-kusum: 160, pmfby: 167, pmksy-pdmc: 167, raitha-siri: 136, shc: 136
+label/format/language gate on all rows: PASS

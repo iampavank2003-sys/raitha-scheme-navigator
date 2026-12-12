@@ -1,0 +1,45 @@
+TRAINING DATA (train_v1.jsonl) vs GOLD TEST SET - overlap report
+train rows: 1270   gold rows: 200
+exact duplicate questions: 0
+char-5gram Jaccard to nearest gold question: max 0.316, mean 0.127
+distribution: <0.3: 1269, 0.3-0.45: 1, 0.45-0.6: 0, 0.6-0.8: 0, >=0.8: 0
+rows >= 0.6 (warn): 0   rows >= 0.8 (fail): 0
+
+10 most similar pairs (similarity, longest shared word run):
+  0.316  run= 5  train-0628 ~ gold-190
+     TRAIN: Sir, I have a doubt. I grew foxtail millet (navane) together with little millet (saame) on 1.8 hectares, and both are recorded in the crop survey. Do I qualify for the Raitha Siri millet incentive?
+     GOLD : Shivappa here, age 43, Mandya district. I grow little millet (saame) on 4 hectares, all recorded in the crop survey. Can I apply for Raitha Siri (millet incentive)?
+  0.294  run= 3  train-0474 ~ gold-129
+     TRAIN: ನನ್ನ 7 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಹೆದ್ದಾರಿಯ ಪಕ್ಕದಲ್ಲಿದೆ, ಆದರೆ ಹತ್ತಿರದ ಉಪಕೇಂದ್ರ 10 ಕಿ.ಮೀ. ದೂರದ ತಾಲ್ಲೂಕು ಕೇಂದ್ರದಲ್ಲಿದೆ. ಘಟಕ-ಎ ಯಡಿ ಸೋಲಾರ್ ಘಟಕ ಬೇಕು. ಪಿಎಂ-ಕುಸುಮ್ ಸೋಲಾರ್ ಯೋಜನೆ ಸಿಗುವ ಸಾಧ್ಯತೆ ನನಗೆ ಇದೆಯಾ?
+     GOLD : ಕೋಲಾರ ಜಿಲ್ಲೆಯ ಒಂದು ಹಳ್ಳಿಯ ರೈತ ನಾನು, ವಯಸ್ಸು 48. ನನ್ನ 8 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಇದೆ, ಆದರೆ ಹತ್ತಿರದ ಉಪಕೇಂದ್ರ 15 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿದೆ. ಘಟಕ-ಎ ಯಲ್ಲಿ ಸೋಲಾರ್ ವಿದ್ಯುತ್ ಘಟಕ ಹಾಕಬೇಕು. ದಯವಿಟ್ಟು ತಿಳಿಸಿ, ಪಿಎಂ-ಕುಸುಮ್ (ಸೋಲಾರ್ ಪಂಪ್) ಯೋಜನೆ ನನಗೆ ಸಿಗುತ್ತಾ?
+  0.291  run= 3  train-0458 ~ gold-129
+     TRAIN: ನಮಸ್ಕಾರ ಸರ್, ನಾನು ಬಾಗಲಕೋಟೆ ಜಿಲ್ಲೆಯ ಒಂದು ಹಳ್ಳಿಯಿಂದ ತಿಮ್ಮಪ್ಪ, ನನಗೆ 47 ವರ್ಷ. ನನ್ನ 5 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಹೆದ್ದಾರಿಯ ಪಕ್ಕದಲ್ಲಿದೆ, ಆದರೆ ಹತ್ತಿರದ ಉಪಕೇಂದ್ರ 7 ಕಿ.ಮೀ. ದೂರದ ತಾಲ್ಲೂಕು ಕೇಂದ್ರದಲ್ಲಿದೆ. ಘಟಕ-ಎ ಯಡಿ ಸೋಲಾರ್ ಘಟಕ ಬೇಕು. ಸೋಲಾರ್ ಪಂಪ್ ಸಹಾಯಧನ (ಪಿಎಂ-ಕುಸುಮ್) ಸಿಗುವ ಸಾಧ್ಯತೆ ನನಗೆ ಇದೆಯಾ?
+     GOLD : ಕೋಲಾರ ಜಿಲ್ಲೆಯ ಒಂದು ಹಳ್ಳಿಯ ರೈತ ನಾನು, ವಯಸ್ಸು 48. ನನ್ನ 8 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಇದೆ, ಆದರೆ ಹತ್ತಿರದ ಉಪಕೇಂದ್ರ 15 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿದೆ. ಘಟಕ-ಎ ಯಲ್ಲಿ ಸೋಲಾರ್ ವಿದ್ಯುತ್ ಘಟಕ ಹಾಕಬೇಕು. ದಯವಿಟ್ಟು ತಿಳಿಸಿ, ಪಿಎಂ-ಕುಸುಮ್ (ಸೋಲಾರ್ ಪಂಪ್) ಯೋಜನೆ ನನಗೆ ಸಿಗುತ್ತಾ?
+  0.290  run= 5  train-0608 ~ gold-190
+     TRAIN: I farm in Ballari district. I grew foxtail millet (navane) together with little millet (saame) on 1.2 hectares, and both are recorded in the crop survey. Will Raitha Siri be given to me?
+     GOLD : Shivappa here, age 43, Mandya district. I grow little millet (saame) on 4 hectares, all recorded in the crop survey. Can I apply for Raitha Siri (millet incentive)?
+  0.286  run= 6  train-0593-r ~ gold-188
+     TRAIN: Hello sir, I am calling from Bengaluru Rural; my age is 62. The agriculture department gave me free seeds and inputs for a millet demonstration plot under the FNS (Food and Nutrition Security) programme this year. I grow foxtail millet (navane) on 0.75 hectares. Can you check whether the Raitha Siri millet incentive applies to me?
+     GOLD : Hanumanthappa here, age 36, Gadag district. I grow foxtail millet (navane) on 1 hectares, and this year I also got a millet demonstration under the Food and Nutrition Security (FNS) scheme. Please tell me if I qualify for Raitha Siri (millet incentive).
+  0.281  run= 6  train-0461 ~ gold-134
+     TRAIN: Sir, I have a doubt. My 5 HP grid-connected pump's RR number is still in my late father's name. I want to solarise it under PM-KUSUM. Do I qualify for the solar pump subsidy (PM-KUSUM)?
+     GOLD : I am a farmer from Chitradurga, 61 years old. I have a 7.5 HP grid-connected borewell pump with an RR number in my name. I want to solarise it. Can I apply for PM-KUSUM (solar pumps)?
+  0.280  run= 6  train-0277 ~ gold-081
+     TRAIN: ನಮಸ್ಕಾರ ಸರ್, ನಾನು ಕೊಡಗು ಜಿಲ್ಲೆಯ ಒಂದು ಹಳ್ಳಿಯಿಂದ ಸುಮಿತ್ರಾ, ನನಗೆ 58 ವರ್ಷ. ಮಣ್ಣಿನ ಜೊತೆಗೆ ನನ್ನ 3.5 ಎಕರೆಯ ಕೊಳವೆಬಾವಿ ನೀರಿನ ಉಪ್ಪಿನ ಅಂಶವನ್ನೂ ಪರೀಕ್ಷಿಸಬೇಕು. ಇದು ಮಣ್ಣು ಆರೋಗ್ಯ ಚೀಟಿ ಯೋಜನೆಯಲ್ಲಿ ಸೇರಿದೆಯೇ?
+     GOLD : ತುಮಕೂರು ಜಿಲ್ಲೆಯ ಒಂದು ಹಳ್ಳಿಯ ರೈತ ನಾನು, ವಯಸ್ಸು 38. ನನ್ನ 3 ಎಕರೆಯ ಮಣ್ಣಿನಲ್ಲಿ ಪೋಷಕಾಂಶ ಮಾತ್ರವಲ್ಲ, ಭಾರ ಲೋಹ ಮತ್ತು ಕೀಟನಾಶಕ ಉಳಿಕೆಯನ್ನೂ ಪರೀಕ್ಷಿಸಬೇಕು. ಇದು ಮಣ್ಣು ಆರೋಗ್ಯ ಚೀಟಿ ಯೋಜನೆಯಲ್ಲಿ ಸಾಧ್ಯವೇ?
+  0.278  run= 4  train-0412 ~ gold-129
+     TRAIN: ನಮಸ್ಕಾರ ಸರ್, ನಾನು ಕೊಡಗು ಜಿಲ್ಲೆಯ ಒಂದು ಹಳ್ಳಿಯಿಂದ ಈರಣ್ಣ, ನನಗೆ 45 ವರ್ಷ. ನಮ್ಮ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಗೆ ವಿದ್ಯುತ್ ಉಪಕೇಂದ್ರದಿಂದ 4.5 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿ 7 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಇದೆ. ಅಲ್ಲಿ ಸೋಲಾರ್ ವಿದ್ಯುತ್ ಘಟಕ ಹಾಕಬೇಕೆಂದು ಸದಸ್ಯರು ಬಯಸುತ್ತಾರೆ. ನಮ್ಮ ಪಂಚಾಯಿತಿ ಪಿಎಂ-ಕುಸುಮ್‌ಗೆ ಅರ್ಹವೇ?
+     GOLD : ಕೋಲಾರ ಜಿಲ್ಲೆಯ ಒಂದು ಹಳ್ಳಿಯ ರೈತ ನಾನು, ವಯಸ್ಸು 48. ನನ್ನ 8 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಇದೆ, ಆದರೆ ಹತ್ತಿರದ ಉಪಕೇಂದ್ರ 15 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿದೆ. ಘಟಕ-ಎ ಯಲ್ಲಿ ಸೋಲಾರ್ ವಿದ್ಯುತ್ ಘಟಕ ಹಾಕಬೇಕು. ದಯವಿಟ್ಟು ತಿಳಿಸಿ, ಪಿಎಂ-ಕುಸುಮ್ (ಸೋಲಾರ್ ಪಂಪ್) ಯೋಜನೆ ನನಗೆ ಸಿಗುತ್ತಾ?
+  0.273  run= 6  train-0462 ~ gold-140
+     TRAIN: I farm in Dharwad district. I want to set up a small 100 kW grid-connected solar plant on my 1.75 acres of barren land near the sub-station and sell the power. Do I qualify for PM-KUSUM?
+     GOLD : I am a farmer from Mandya, 55 years old. I have 5 acres of barren land 3 km from the electricity sub-station. I want to set up a solar power plant and sell power to the ESCOM. Please tell me if I qualify for PM-KUSUM (solar pumps).
+  0.271  run= 4  train-0434 ~ gold-135
+     TRAIN: ನಮ್ಮ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಗೆ ವಿದ್ಯುತ್ ಉಪಕೇಂದ್ರದಿಂದ 1.5 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿ 7 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಇದೆ. ಅಲ್ಲಿ ಸೋಲಾರ್ ವಿದ್ಯುತ್ ಘಟಕ ಹಾಕಬೇಕೆಂದು ಸದಸ್ಯರು ಬಯಸುತ್ತಾರೆ. ನಮ್ಮ ಪಂಚಾಯಿತಿ ಪಿಎಂ-ಕುಸುಮ್‌ಗೆ ಅರ್ಹವೇ?
+     GOLD : ನಮಸ್ಕಾರ, ನಾನು ವಿಜಯಪುರ ಜಿಲ್ಲೆಯಿಂದ ರಮೇಶ್, 56 ವರ್ಷ. ವಿದ್ಯುತ್ ಉಪಕೇಂದ್ರದಿಂದ 2 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿ ನನ್ನ 4 ಎಕರೆ ಬಂಜರು ಜಮೀನು ಇದೆ. ಸೋಲಾರ್ ವಿದ್ಯುತ್ ಘಟಕ ಹಾಕಿ ಎಸ್ಕಾಂಗೆ ವಿದ್ಯುತ್ ಮಾರಬೇಕು. ಪಿಎಂ-ಕುಸುಮ್ (ಸೋಲಾರ್ ಪಂಪ್) ಯೋಜನೆಗೆ ನಾನು ಅರ್ಜಿ ಹಾಕಬಹುದಾ?
+
+ANSWER QUALITY (our scorer applied to the training answers):
+  format OK      : 1270/1270
+  STATUS matches : 1270/1270
+  language match : 1270/1270
+
+RESULT: PASS

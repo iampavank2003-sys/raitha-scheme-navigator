@@ -1,0 +1,45 @@
+TRAINING DATA (train_v2.jsonl) vs GOLD TEST SET - overlap report
+train rows: 1526   gold rows: 200
+exact duplicate questions: 0
+char-5gram Jaccard to nearest gold question: max 0.371, mean 0.140
+distribution: <0.3: 1509, 0.3-0.45: 17, 0.45-0.6: 0, 0.6-0.8: 0, >=0.8: 0
+rows >= 0.6 (warn): 0   rows >= 0.8 (fail): 0
+
+10 most similar pairs (similarity, longest shared word run):
+  0.371  run=10  train2-0130 ~ gold-111
+     TRAIN: I farm in Ramanagara district. I have 20 acres of arecanut and want drip irrigation on all of it. I have Aadhaar and will buy a BIS-marked system. Do I qualify for the drip/sprinkler subsidy?
+     GOLD : Gowramma here, age 52, Mandya district. I have 20 acres of sugarcane and want drip on the entire area. I have Aadhaar and will buy a BIS-marked system. Please tell me if I qualify for PMKSY Per Drop More Crop (drip/sprinkler subsidy).
+  0.352  run= 7  train2-0194 ~ gold-136
+     TRAIN: Sir, I have a doubt. I want to cover my 3.5 acres of irrigated farm land with ordinary ground-mounted solar panels under Component A and stop farming there. Is this allowed under PM-KUSUM?
+     GOLD : My name is Ramesh, I am 38, from a village in Haveri. I want to put normal ground-mounted solar panels on my 4 acres of irrigated farmland under Component A and stop farming there. Can I apply for PM-KUSUM (solar pumps)?
+  0.352  run= 7  train2-0198 ~ gold-136
+     TRAIN: Namaskara, this is Jayamma from a village in Bagalkot district, 57 years old. I want to cover my 3.5 acres of irrigated farm land with ordinary ground-mounted solar panels under Component A and stop farming there. Is this allowed under PM-KUSUM?
+     GOLD : My name is Ramesh, I am 38, from a village in Haveri. I want to put normal ground-mounted solar panels on my 4 acres of irrigated farmland under Component A and stop farming there. Can I apply for PM-KUSUM (solar pumps)?
+  0.336  run=11  train2-0222 ~ gold-171
+     TRAIN: I farm in Yadgir district. A farm pond was dug on my land under MGNREGA four years ago. Now I want a bigger pond under Krishi Bhagya. What is my eligibility under Krishi Bhagya?
+     GOLD : Renuka here, age 33, Gadag district. A farm pond was dug on my land under MGNREGA in 2021. I want a new farm pond under Krishi Bhagya for my 2 acres. Can I get Krishi Bhagya?
+  0.336  run= 7  train2-0196 ~ gold-136
+     TRAIN: I farm in Shivamogga district. I want to cover my 2.25 acres of irrigated farm land with ordinary ground-mounted solar panels under Component A and stop farming there. Is this allowed under PM-KUSUM?
+     GOLD : My name is Ramesh, I am 38, from a village in Haveri. I want to put normal ground-mounted solar panels on my 4 acres of irrigated farmland under Component A and stop farming there. Can I apply for PM-KUSUM (solar pumps)?
+  0.333  run= 6  train2-0160 ~ gold-140
+     TRAIN: Our Farmer Producer Organisation owns 5 acres of rocky, uncultivable land about 2 km from the electricity sub-station. We want to set up a 1 MW solar plant and sell the power. Do I qualify for PM-KUSUM?
+     GOLD : I am a farmer from Mandya, 55 years old. I have 5 acres of barren land 3 km from the electricity sub-station. I want to set up a solar power plant and sell power to the ESCOM. Please tell me if I qualify for PM-KUSUM (solar pumps).
+  0.330  run= 7  train2-0200 ~ gold-136
+     TRAIN: I farm in Bengaluru Rural district. I want to cover my 2.25 acres of irrigated farm land with ordinary ground-mounted solar panels under Component A and stop farming there. Is this allowed under PM-KUSUM?
+     GOLD : My name is Ramesh, I am 38, from a village in Haveri. I want to put normal ground-mounted solar panels on my 4 acres of irrigated farmland under Component A and stop farming there. Can I apply for PM-KUSUM (solar pumps)?
+  0.329  run= 9  train2-0028 ~ gold-011
+     TRAIN: I farm in Chikkamagaluru district. My wife is a permanent teacher in a government high school. The 6 acres are in my name. Do I qualify for PM Kisan Samman Nidhi?
+     GOLD : My name is Prakash, I am 41, from a village in Kolar. I have 3 acres in my name. My spouse is a permanent teacher in a government high school. Please tell me if I qualify for PM-KISAN.
+  0.327  run=10  train2-0218 ~ gold-155
+     TRAIN: Sir, I have a doubt. A farm pond was dug on my land under MGNREGA four years ago. Now I want a bigger pond under Krishi Bhagya. Do I qualify for Krishi Bhagya?
+     GOLD : I am Gowramma, 52 years old, from Haveri district. A farm pond was dug on my land under MGNREGA in 2021. I want a new farm pond under Krishi Bhagya for my 3 acres. Can I apply for Krishi Bhagya?
+  0.327  run= 7  train2-0129 ~ gold-108
+     TRAIN: ನಾನು ಉಡುಪಿ ಜಿಲ್ಲೆಯಲ್ಲಿ ಕೃಷಿ ಮಾಡುತ್ತೇನೆ. ನನ್ನ 20 ಎಕರೆ ಅಡಿಕೆ ತೋಟಕ್ಕೆ ಪೂರ್ತಿ ಹನಿ ನೀರಾವರಿ ಬೇಕು. ಆಧಾರ್ ಇದೆ, BIS ಗುರುತಿನ ವ್ಯವಸ್ಥೆ ಖರೀದಿಸುತ್ತೇನೆ. ನನಗೆ ಪ್ರತಿ ಹನಿಗೆ ಹೆಚ್ಚು ಬೆಳೆ ಯೋಜನೆ ಪಡೆಯುವ ಅರ್ಹತೆ ಇದೆಯಾ, ತಿಳಿಸಿ.
+     GOLD : ನಾನು ರೇಣುಕಾ, ಬೆಳಗಾವಿ ಜಿಲ್ಲೆಯ ರೈತ. ವಯಸ್ಸು 47 ವರ್ಷ. ನನ್ನ 20 ಎಕರೆಯಲ್ಲಿ ಕಬ್ಬು ಇದೆ, ಪೂರ್ತಿ ಜಮೀನಿಗೆ ಹನಿ ನೀರಾವರಿ ಬೇಕು. ಆಧಾರ್ ಇದೆ, BIS ಗುರುತಿನ ಉಪಕರಣ ಖರೀದಿಸುತ್ತೇನೆ. ನಾನು ಪ್ರತಿ ಹನಿಗೆ ಹೆಚ್ಚು ಬೆಳೆ (ಹನಿ/ತುಂತುರು ನೀರಾವರಿ ಸಹಾಯಧನ) ಯೋಜನೆಗೆ ಅರ್ಹತೆ ಹೊಂದಿದ್ದೇನೆಯೇ?
+
+ANSWER QUALITY (our scorer applied to the training answers):
+  format OK      : 1526/1526
+  STATUS matches : 1526/1526
+  language match : 1526/1526
+
+RESULT: PASS

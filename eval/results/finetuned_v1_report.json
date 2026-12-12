@@ -1,0 +1,2055 @@
+{
+ "report": {
+  "n": 200,
+  "missing_predictions": 0,
+  "status_acc_strict": 81.0,
+  "status_acc_lenient": 81.0,
+  "format_ok_pct": 100.0,
+  "lang_match_pct": 97.5,
+  "no_status_found_pct": 0.0,
+  "per_scheme_strict": {
+   "kcc": 68.0,
+   "krishi-bhagya": 88.0,
+   "pm-kisan": 92.0,
+   "pm-kusum": 88.0,
+   "pmfby": 92.0,
+   "pmksy-pdmc": 76.0,
+   "raitha-siri": 56.0,
+   "shc": 88.0
+  },
+  "per_lang_strict": {
+   "en": 78.8,
+   "kn": 83.3
+  },
+  "per_gold_status_strict": {
+   "ELIGIBLE": 90.4,
+   "NEEDS VERIFICATION": 71.2,
+   "NOT ELIGIBLE": 78.7
+  },
+  "confusion_strict": {
+   "ELIGIBLE": {
+    "ELIGIBLE": 66,
+    "NOT ELIGIBLE": 4,
+    "NEEDS VERIFICATION": 3,
+    "NONE": 0
+   },
+   "NOT ELIGIBLE": {
+    "ELIGIBLE": 6,
+    "NOT ELIGIBLE": 59,
+    "NEEDS VERIFICATION": 10,
+    "NONE": 0
+   },
+   "NEEDS VERIFICATION": {
+    "ELIGIBLE": 11,
+    "NOT ELIGIBLE": 4,
+    "NEEDS VERIFICATION": 37,
+    "NONE": 0
+   }
+  },
+  "model": "Qwen/Qwen3.5-4B",
+  "adapter": "/kaggle/input/datasets/pkaisolution/raitha-adapter-v1/raitha_adapter_v1",
+  "run": "finetuned_v1"
+ },
+ "rows": [
+  {
+   "id": "gold-001",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-002",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-003",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-004",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-005",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-006",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-007",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-008",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-009",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-010",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-011",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-012",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-013",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-014",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-015",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-016",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-017",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-018",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-019",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-020",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-021",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-022",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-023",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-024",
+   "scheme": "pm-kisan",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-025",
+   "scheme": "pm-kisan",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-026",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-027",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-028",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-029",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-030",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-031",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-032",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-033",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-034",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-035",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-036",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-037",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-038",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-039",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-040",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-041",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-042",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-043",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-044",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-045",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-046",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-047",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-048",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-049",
+   "scheme": "pmfby",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-050",
+   "scheme": "pmfby",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-051",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-052",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": false
+  },
+  {
+   "id": "gold-053",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-054",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": false
+  },
+  {
+   "id": "gold-055",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-056",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-057",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-058",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-059",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-060",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-061",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-062",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-063",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-064",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-065",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-066",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-067",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-068",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-069",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-070",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-071",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-072",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-073",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-074",
+   "scheme": "kcc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": false
+  },
+  {
+   "id": "gold-075",
+   "scheme": "kcc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-076",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-077",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-078",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-079",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-080",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-081",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-082",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-083",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-084",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-085",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-086",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-087",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-088",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-089",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-090",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-091",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-092",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-093",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-094",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-095",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-096",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-097",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-098",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-099",
+   "scheme": "shc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-100",
+   "scheme": "shc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-101",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-102",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-103",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-104",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-105",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-106",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-107",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-108",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-109",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-110",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-111",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-112",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-113",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-114",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-115",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-116",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-117",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-118",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-119",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-120",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-121",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-122",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-123",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-124",
+   "scheme": "pmksy-pdmc",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-125",
+   "scheme": "pmksy-pdmc",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-126",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-127",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-128",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-129",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-130",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-131",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-132",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-133",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-134",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-135",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-136",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-137",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-138",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-139",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-140",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-141",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-142",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-143",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-144",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-145",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-146",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-147",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-148",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-149",
+   "scheme": "pm-kusum",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-150",
+   "scheme": "pm-kusum",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-151",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-152",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-153",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-154",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-155",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-156",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-157",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-158",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-159",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-160",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-161",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-162",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-163",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-164",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-165",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-166",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-167",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-168",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-169",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-170",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-171",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-172",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-173",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-174",
+   "scheme": "krishi-bhagya",
+   "lang": "kn",
+   "gold": "ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-175",
+   "scheme": "krishi-bhagya",
+   "lang": "en",
+   "gold": "ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-176",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-177",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-178",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-179",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": false
+  },
+  {
+   "id": "gold-180",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-181",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-182",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-183",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-184",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-185",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-186",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-187",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-188",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-189",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-190",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-191",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-192",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-193",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-194",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-195",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-196",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-197",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NOT ELIGIBLE",
+   "strict": "NOT ELIGIBLE",
+   "lenient": "NOT ELIGIBLE",
+   "fmt": true,
+   "lang_ok": false
+  },
+  {
+   "id": "gold-198",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NOT ELIGIBLE",
+   "strict": "ELIGIBLE",
+   "lenient": "ELIGIBLE",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-199",
+   "scheme": "raitha-siri",
+   "lang": "kn",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  },
+  {
+   "id": "gold-200",
+   "scheme": "raitha-siri",
+   "lang": "en",
+   "gold": "NEEDS VERIFICATION",
+   "strict": "NEEDS VERIFICATION",
+   "lenient": "NEEDS VERIFICATION",
+   "fmt": true,
+   "lang_ok": true
+  }
+ ]
+}

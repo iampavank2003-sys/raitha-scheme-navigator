@@ -1,0 +1,4 @@
+gold_test.jsonl FROZEN on 2026-12-08 after human review (40/40 rows OK).
+SHA-256: 5554045e2da48b8017f5e4c26bb7caa5454e47d4b2f30df0c76288a7d0b7f2c8
+Rows: 200
+Do not edit. Never train on it.

@@ -1,0 +1,29 @@
+{
+  "finetune_job_id": "2f6f341b-bc7d-478c-9983-2e210a70922a",
+  "training_experiment_id": "a3fd3e88-fc6c-4802-a7ce-ce9e97a74051",
+  "original_model_name": "Qwen/Qwen3.5-4B",
+  "trained_model_name": "adaption_qwen3_5_4b_raitha_scheme_navigator_a3fd3e88",
+  "training_method": "sft",
+  "training_type": "lora",
+  "data_format": "chat",
+  "hyperparams": {
+    "lora": true,
+    "lora_r": 32,
+    "n_evals": 5,
+    "n_epochs": 5,
+    "batch_size": 8,
+    "lora_alpha": 64,
+    "lora_dropout": 0.05,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.08,
+    "weight_decay": 0.02,
+    "learning_rate": 0.0002,
+    "max_grad_norm": 1,
+    "base_model_size": "4B",
+    "train_on_inputs": false,
+    "training_method": "sft",
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj"
+  }
+}
