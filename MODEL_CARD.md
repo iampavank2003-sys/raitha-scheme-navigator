@@ -82,15 +82,15 @@ Same hardware (Kaggle T4 x2), bf16 and greedy decoding for every model.
 
 | Metric | Base Qwen3.5-4B | Base + rule cards | v1 | **v1 + rule cards (this release)** |
 |---|---|---|---|---|
-| STATUS accuracy | 45.0 | BC_STATUS | 81.0 | **90.0** |
-| English / Kannada | 51.0 / 38.5 | BC_LANG | 78.8 / 83.3 | 91.3 / 88.5 |
-| NOT ELIGIBLE recall | 21.3 | BC_NE | 78.7 | 85.3 |
-| NEEDS VERIFICATION recall | 90.4 | BC_NV | 71.2 | 84.6 |
-| Told "eligible" wrongly | 8 | BC_FE | 17 | 8 |
-| Format followed | 92.5 | BC_FMT | 100 | 100 |
-| Answered in the question's language | 67.5 | BC_LANGOK | 97.5 | 96.0 |
-| REASON correct (automatic checker) | – | BC_REASON | 47.0 | 71.0 |
-| Fully usable (STATUS + REASON right) | – | BC_USABLE | 42.0 | 65.0 |
+| STATUS accuracy | 45.0 | *running* | 81.0 | **90.0** |
+| English / Kannada | 51.0 / 38.5 | *running* | 78.8 / 83.3 | 91.3 / 88.5 |
+| NOT ELIGIBLE recall | 21.3 | *running* | 78.7 | 85.3 |
+| NEEDS VERIFICATION recall | 90.4 | *running* | 71.2 | 84.6 |
+| Told "eligible" wrongly | 8 | *running* | 17 | 8 |
+| Format followed | 92.5 | *running* | 100 | 100 |
+| Answered in the question's language | 67.5 | *running* | 97.5 | 96.0 |
+| REASON correct (automatic checker) | – | *running* | 47.0 | 71.0 |
+| Fully usable (STATUS + REASON right) | – | *running* | 42.0 | 65.0 |
 
 The REASON checker compares each reason with the gold reason and flags known wrong claims per scheme; it agrees
 with a full hand review of 200 v1 answers on 87% of rows. Hand review of v1: 44% fully usable.
@@ -124,6 +124,6 @@ with a full hand review of 200 v1 answers on 87% of rows. Hand review of v1: 44%
 
 ## Links
 
-- Code, data generators, evaluation notebook: *GitHub link (tbd)*
+- Code, data generators, evaluation notebook: https://github.com/iampavank2003-sys/raitha-scheme-navigator
 - Kaggle: *link (tbd)*
 - Built with [Adaption](https://adaptionlabs.ai) Adaptive Data, AutoScientist and Visualize.

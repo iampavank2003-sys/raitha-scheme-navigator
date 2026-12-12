@@ -1,6 +1,5 @@
 # Raitha Scheme Navigator (ರೈತ ಯೋಜನೆ ಮಾರ್ಗದರ್ಶಿ)
 
-<!-- DRAFT 2026-12-12. Numbers below are v1 + rule cards; replace with the final model's numbers after the v2 eval. -->
 
 A small open model that tells a Karnataka farmer, **in Kannada or English**, whether they qualify for a
 government scheme, **why**, which documents to bring and where to apply.
