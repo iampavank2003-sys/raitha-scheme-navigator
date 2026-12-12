@@ -4,10 +4,11 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
-# usage: python build_notebook.py [RUN_NAME] [RULE_CARDS: none|system|user] [OUT_FILE]
+# usage: python build_notebook.py [RUN_NAME] [RULE_CARDS: none|system|user] [OUT_FILE] [ADAPTER: auto|none]
 RUN = sys.argv[1] if len(sys.argv) > 1 else "finetuned_v1_cards"
 CARDS_MODE = sys.argv[2] if len(sys.argv) > 2 else "system"
 OUT_FILE = sys.argv[3] if len(sys.argv) > 3 else "eval_kaggle.ipynb"
+ADAPTER_LIT = "None" if (len(sys.argv) > 4 and sys.argv[4] == "none") else '"auto"'
 CARDS_LIT = "False" if CARDS_MODE == "none" else repr(CARDS_MODE).replace("'", '"')
 SCORE = (HERE / "score.py").read_text(encoding="utf-8")
 PROMPT = (HERE / "system_prompt.txt").read_text(encoding="utf-8")
@@ -42,7 +43,7 @@ cells = [
     code("%%writefile reason_check.py\n" + CHECK_PY),
     code(f'''# ---- CONFIG ----
 MODEL_ID    = "Qwen/Qwen3.5-4B"   # base model
-ADAPTER_DIR = "auto"              # None = base model only; "auto" = find adapter_config.json in /kaggle/input
+ADAPTER_DIR = {ADAPTER_LIT}              # None = base model only; "auto" = find adapter_config.json in /kaggle/input
 RUN_NAME    = "{RUN}"  # "baseline", "finetuned_v1", "finetuned_v1_cards", "finetuned_v2", ...
 RULE_CARDS  = {CARDS_LIT}            # False | "system" (card in system prompt; v1) | "user" (card + question in user message; v2 format)
 BATCH_SIZE  = 8
