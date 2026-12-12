@@ -10,6 +10,11 @@ PMKSY Per Drop More Crop, PM-KUSUM (solar pumps), Krishi Bhagya (farm ponds) and
 Built for the HackCulture × Adaption **Adaptive Intelligence Challenge** (December 2026) with Adaption's
 Adaptive Data, AutoScientist and Visualize. Base model: **Qwen/Qwen3.5-4B** (Apache-2.0), LoRA adapter.
 
+**Links:** [model on Hugging Face](https://huggingface.co/Pavank-AI-Solutions/raitha-scheme-navigator-kn) ·
+[evaluation notebook on Kaggle](https://www.kaggle.com/code/pkaisolution/raitha-scheme-navigator-gold-set-evaluation) ·
+Kaggle datasets: [adapter](https://www.kaggle.com/datasets/pkaisolution/raitha-adapter-v1),
+[frozen test set](https://www.kaggle.com/datasets/pkaisolution/raitha-gold-tes)
+
 ## Every answer has the same 7 lines
 
 ```
@@ -45,15 +50,16 @@ The REASON check (`eval/reason_check.py`) agrees with a full hand review of 200 
 
 ## Reproduce the numbers
 
-Open `eval/eval_kaggle.ipynb` (v1) or `eval/eval_kaggle_v2.ipynb` (v2) on Kaggle with GPU T4 x2, attach the adapter and
-`gold/gold_test.jsonl`, and Run All. The notebook checks the test file's SHA-256, writes predictions and a report,
+The public [Kaggle notebook](https://www.kaggle.com/code/pkaisolution/raitha-scheme-navigator-gold-set-evaluation)
+is `eval/eval_kaggle.ipynb` (v1 + rule cards, the released setting): copy it, keep the two public datasets attached
+(GPU T4 x2) and Run All. `eval/eval_kaggle_control.ipynb` runs the base model with the same rule cards (no adapter). The notebook checks the test file's SHA-256, writes predictions and a report,
 and prints the STATUS and REASON scores.
 
 ## How to use
 
 ```bash
 pip install "transformers>=5" peft accelerate torch
-python infer.py --adapter <HF repo or local folder> "ನಾನು 2 ಎಕರೆ ಜಮೀನು ಹೊಂದಿದ್ದೇನೆ, ಆದಾಯ ತೆರಿಗೆ ಕಟ್ಟುತ್ತೇನೆ. ಪಿಎಂ-ಕಿಸಾನ್‌ಗೆ ಅರ್ಹನೇ?"
+python infer.py --adapter Pavank-AI-Solutions/raitha-scheme-navigator-kn "ನಾನು 2 ಎಕರೆ ಜಮೀನು ಹೊಂದಿದ್ದೇನೆ, ಆದಾಯ ತೆರಿಗೆ ಕಟ್ಟುತ್ತೇನೆ. ಪಿಎಂ-ಕಿಸಾನ್‌ಗೆ ಅರ್ಹನೇ?"
 ```
 
 `infer.py` finds the scheme in the question, adds its rule card (`rule_cards.json`) and the system prompt

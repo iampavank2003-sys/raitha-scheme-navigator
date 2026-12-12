@@ -125,5 +125,5 @@ with a full hand review of 200 v1 answers on 87% of rows. Hand review of v1: 44%
 ## Links
 
 - Code, data generators, evaluation notebook: https://github.com/iampavank2003-sys/raitha-scheme-navigator
-- Kaggle: *link (tbd)*
+- Kaggle evaluation notebook: https://www.kaggle.com/code/pkaisolution/raitha-scheme-navigator-gold-set-evaluation
 - Built with [Adaption](https://adaptionlabs.ai) Adaptive Data, AutoScientist and Visualize.
