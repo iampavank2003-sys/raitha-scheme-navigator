@@ -80,20 +80,26 @@ frozen (SHA-256 `5554045e2da48b8017f5e4c26bb7caa5454e47d4b2f30df0c76288a7d0b7f2c
 No training row is closer than 0.37 character-5-gram Jaccard to any test question.
 Same hardware (Kaggle T4 x2), bf16 and greedy decoding for every model.
 
-| Metric | Base Qwen3.5-4B | v1 | **v1 + rule cards (this release)** |
-|---|---|---|---|
-| STATUS accuracy | 45.0 | 81.0 | **90.0** |
-| English / Kannada | 51.0 / 38.5 | 78.8 / 83.3 | 91.3 / 88.5 |
-| NOT ELIGIBLE recall | 21.3 | 78.7 | 85.3 |
-| NEEDS VERIFICATION recall | 90.4 | 71.2 | 84.6 |
-| Told "eligible" wrongly | 8 | 17 | 8 |
-| Format followed | 92.5 | 100 | 100 |
-| Answered in the question's language | 67.5 | 97.5 | 96.0 |
-| REASON correct (automatic checker) | – | 47.0 | 71.0 |
-| Fully usable (STATUS + REASON right) | – | 42.0 | 65.0 |
+| Metric | Base Qwen3.5-4B | Base + rule cards (control) | v1 | **v1 + rule cards (this release)** |
+|---|---|---|---|---|
+| STATUS accuracy | 45.0 | 78.0 | 81.0 | **90.0** |
+| English / Kannada | 51.0 / 38.5 | 83.7 / 71.9 | 78.8 / 83.3 | 91.3 / 88.5 |
+| NOT ELIGIBLE recall | 21.3 | 65.3 | 78.7 | 85.3 |
+| NEEDS VERIFICATION recall | 90.4 | 76.9 | 71.2 | 84.6 |
+| Told "eligible" wrongly | 8 | 8 | 17 | 8 |
+| Format followed | 92.5 | 98.5 | 100 | 100 |
+| Answered in the question's language | 67.5 | 79.5 | 97.5 | 96.0 |
+| REASON correct (automatic checker) | – | 76.5 | 47.0 | 71.0 |
+| Fully usable (STATUS + REASON right) | – | 58.5 | 42.0 | 65.0 |
 
 The REASON checker compares each reason with the gold reason and flags known wrong claims per scheme; it agrees
 with a full hand review of 200 v1 answers on 87% of rows. Hand review of v1: 44% fully usable.
+
+**What the adapter adds.** The control column is the base model given the same rule cards, no adapter
+(`eval/eval_kaggle_control.ipynb`). Rule cards alone take the base model from 45% to 78%; the fine-tuned adapter
+adds 12 more points (90%), mostly on Kannada (71.9 → 88.5), on catching NOT ELIGIBLE cases (65.3 → 85.3) and on
+answering in the farmer's language (79.5 → 96.0). The control writes slightly better reasons (76.5% vs 71.0%), so
+fully usable answers go 58.5% → 65.0%.
 
 ## Training
 
@@ -125,5 +131,6 @@ with a full hand review of 200 v1 answers on 87% of rows. Hand review of v1: 44%
 ## Links
 
 - Code, data generators, evaluation notebook: https://github.com/iampavank2003-sys/raitha-scheme-navigator
+- Kaggle Model (open weights): https://www.kaggle.com/models/pkaisolution/raitha-scheme-navigator-kn
 - Kaggle evaluation notebook: https://www.kaggle.com/code/pkaisolution/raitha-scheme-navigator-gold-set-evaluation
 - Built with [Adaption](https://adaptionlabs.ai) Adaptive Data, AutoScientist and Visualize.
